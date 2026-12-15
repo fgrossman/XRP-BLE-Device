@@ -1,0 +1,432 @@
+{
+ "events": [
+  {
+   "trial": "trial2",
+   "surface": "ground",
+   "load": "reversal 150 ms, effort ramps 0.6->1.0",
+   "boot": "49595",
+   "rest_v": 4.67,
+   "ms_into_burst": 272932,
+   "run_s": 280.0,
+   "lowest_20ms_v": 3.466,
+   "effort": 1.0,
+   "cpu_after_ble_ms": 0,
+   "chip_reset": "not captured",
+   "wd_reason": "-",
+   "uptime_after_ms": null
+  },
+  {
+   "trial": "trial3",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "9642",
+   "rest_v": 4.56,
+   "ms_into_burst": 2013,
+   "run_s": 9.1,
+   "lowest_20ms_v": 3.494,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 1002,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12765
+  },
+  {
+   "trial": "trial3",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "16701",
+   "rest_v": 4.54,
+   "ms_into_burst": 2034,
+   "run_s": 9.2,
+   "lowest_20ms_v": 3.501,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 1019,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12634
+  },
+  {
+   "trial": "trial3",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "16426",
+   "rest_v": 4.53,
+   "ms_into_burst": 7041,
+   "run_s": 14.4,
+   "lowest_20ms_v": 3.449,
+   "effort": 0.7,
+   "cpu_after_ble_ms": 1000,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 11592
+  },
+  {
+   "trial": "trial3",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "15408",
+   "rest_v": 4.5,
+   "ms_into_burst": 7066,
+   "run_s": 14.3,
+   "lowest_20ms_v": 3.449,
+   "effort": 0.7,
+   "cpu_after_ble_ms": 1008,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 11731
+  },
+  {
+   "trial": "trial4",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "17762",
+   "rest_v": 4.52,
+   "ms_into_burst": 2315,
+   "run_s": 9.5,
+   "lowest_20ms_v": 3.436,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 66,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12336
+  },
+  {
+   "trial": "trial4",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "16147",
+   "rest_v": 4.49,
+   "ms_into_burst": 92,
+   "run_s": 7.2,
+   "lowest_20ms_v": 4.137,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 92,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12615
+  },
+  {
+   "trial": "trial4",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "16381",
+   "rest_v": 4.49,
+   "ms_into_burst": 193,
+   "run_s": 7.3,
+   "lowest_20ms_v": 3.764,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 90,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 11728
+  },
+  {
+   "trial": "trial4",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "15653",
+   "rest_v": 4.31,
+   "ms_into_burst": 202,
+   "run_s": 7.4,
+   "lowest_20ms_v": 4.229,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 96,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12538
+  },
+  {
+   "trial": "trial4",
+   "surface": "blocks",
+   "load": "reversal 150 ms, effort from 0.6",
+   "boot": "16399",
+   "rest_v": 4.35,
+   "ms_into_burst": 204,
+   "run_s": 7.4,
+   "lowest_20ms_v": 4.307,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 0,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12638
+  },
+  {
+   "trial": "trial5",
+   "surface": "blocks",
+   "load": "steady spin, effort from 0.6",
+   "boot": "15250",
+   "rest_v": 4.41,
+   "ms_into_burst": 53715,
+   "run_s": 60.8,
+   "lowest_20ms_v": 3.658,
+   "effort": 1.0,
+   "cpu_after_ble_ms": 108,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12318
+  },
+  {
+   "trial": "trial5",
+   "surface": "blocks",
+   "load": "steady spin, effort from 0.6",
+   "boot": "16131",
+   "rest_v": 4.28,
+   "ms_into_burst": 9456,
+   "run_s": 16.7,
+   "lowest_20ms_v": 3.521,
+   "effort": 0.7,
+   "cpu_after_ble_ms": 112,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12248
+  },
+  {
+   "trial": "trial5",
+   "surface": "blocks",
+   "load": "steady spin, effort from 0.6",
+   "boot": "16108",
+   "rest_v": 4.26,
+   "ms_into_burst": 3512,
+   "run_s": 10.8,
+   "lowest_20ms_v": 3.425,
+   "effort": 0.6,
+   "cpu_after_ble_ms": 120,
+   "chip_reset": "0x100",
+   "wd_reason": "0x0",
+   "uptime_after_ms": 12230
+  }
+ ],
+ "traces": {
+  "trial4_17762": [
+   [
+    7197,
+    4.547
+   ],
+   [
+    7397,
+    4.479
+   ],
+   [
+    7571,
+    3.808
+   ],
+   [
+    7680,
+    3.764
+   ],
+   [
+    7800,
+    3.466
+   ],
+   [
+    7918,
+    3.805
+   ],
+   [
+    8023,
+    3.884
+   ],
+   [
+    8129,
+    4.369
+   ],
+   [
+    8247,
+    3.436
+   ],
+   [
+    8358,
+    3.74
+   ],
+   [
+    8571,
+    3.703
+   ],
+   [
+    8685,
+    3.497
+   ],
+   [
+    8796,
+    4.431
+   ],
+   [
+    8911,
+    4.41
+   ],
+   [
+    9113,
+    4.414
+   ],
+   [
+    9221,
+    3.713
+   ],
+   [
+    9334,
+    4.397
+   ],
+   [
+    9446,
+    3.733
+   ]
+  ],
+  "trial4_17762_S": [
+   [
+    1200,
+    4.513,
+    4.503,
+    0.0
+   ],
+   [
+    2210,
+    4.506,
+    4.499,
+    0.0
+   ],
+   [
+    3231,
+    4.513,
+    4.503,
+    0.0
+   ],
+   [
+    4240,
+    4.513,
+    4.503,
+    0.0
+   ],
+   [
+    5244,
+    4.509,
+    4.492,
+    0.0
+   ],
+   [
+    6245,
+    4.516,
+    4.503,
+    0.0
+   ],
+   [
+    7458,
+    4.479,
+    4.479,
+    0.6
+   ],
+   [
+    8445,
+    3.87,
+    3.436,
+    0.6
+   ],
+   [
+    9512,
+    3.733,
+    3.497,
+    0.6
+   ]
+  ]
+ },
+ "rssi": {
+  "trial1": {
+   "all": null,
+   "motors_on": null,
+   "motors_off": null
+  },
+  "trial3": {
+   "all": {
+    "n": 490,
+    "mean": -53.5,
+    "median": -53,
+    "p5": -59,
+    "min": -62,
+    "below_-90": 0.0
+   },
+   "motors_on": {
+    "n": 51,
+    "mean": -53.7,
+    "median": -53,
+    "p5": -60,
+    "min": -61,
+    "below_-90": 0.0
+   },
+   "motors_off": {
+    "n": 132,
+    "mean": -54.3,
+    "median": -54,
+    "p5": -59,
+    "min": -62,
+    "below_-90": 0.0
+   }
+  },
+  "trial4": {
+   "all": {
+    "n": 771,
+    "mean": -54.7,
+    "median": -55,
+    "p5": -60,
+    "min": -70,
+    "below_-90": 0.0
+   },
+   "motors_on": {
+    "n": 15,
+    "mean": -56.1,
+    "median": -55,
+    "p5": -70,
+    "min": -70,
+    "below_-90": 0.0
+   },
+   "motors_off": {
+    "n": 137,
+    "mean": -54.5,
+    "median": -54,
+    "p5": -60,
+    "min": -61,
+    "below_-90": 0.0
+   }
+  },
+  "trial5": {
+   "all": {
+    "n": 648,
+    "mean": -54.9,
+    "median": -55,
+    "p5": -61,
+    "min": -73,
+    "below_-90": 0.0
+   },
+   "motors_on": {
+    "n": 178,
+    "mean": -53.8,
+    "median": -53,
+    "p5": -60,
+    "min": -67,
+    "below_-90": 0.0
+   },
+   "motors_off": {
+    "n": 177,
+    "mean": -53.9,
+    "median": -54,
+    "p5": -60,
+    "min": -62,
+    "below_-90": 0.0
+   }
+  }
+ },
+ "trial1": {
+  "summary_rows": 1150,
+  "bad_rows": 6,
+  "boots": [
+   "101"
+  ],
+  "duration_s": 1198.2,
+  "max_gap_between_rows_s": 6.09,
+  "rest_v_first_min": 4.793,
+  "rest_v_last_min": 4.622,
+  "lowest_v": 3.713,
+  "max_txq": 0,
+  "conns_seen": [
+   1
+  ]
+ }
+}

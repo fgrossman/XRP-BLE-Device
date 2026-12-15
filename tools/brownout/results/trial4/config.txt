@@ -1,0 +1,3 @@
+cfg: 
+rssi_ms: 250
+note: on blocks, reversal load, 100ms heartbeat during bursts, rssi 250ms

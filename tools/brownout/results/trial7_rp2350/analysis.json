@@ -1,0 +1,200 @@
+{
+ "folder": "results/trial7_rp2350",
+ "config": "cfg: \nrssi_ms: 250\nnote: XRP-cd040 (RP2350, non-Beta), batteries as found (4.98 V rest), on blocks, reversal load (same as trial 3/4/6)",
+ "xrp": {
+  "summary_rows": 1150,
+  "bad_rows": 0,
+  "boots": [
+   "64216"
+  ],
+  "duration_s": 1198.4,
+  "max_gap_between_rows_s": 1.27,
+  "rest_v_first_min": 4.935,
+  "rest_v_last_min": 4.793,
+  "lowest_v": 4.02,
+  "max_txq": 48,
+  "conns_seen": [
+   1
+  ]
+ },
+ "xrp_events": [
+  {
+   "boot": "64216",
+   "t": 0.0,
+   "v": "",
+   "vmin": "",
+   "note": "START reset_cause=1 chip_reset=0x10000 wd_reason=0x0 uptime_ms=1440490 freq=150000000"
+  },
+  {
+   "boot": "64216",
+   "t": 1200.015,
+   "v": "4.793",
+   "vmin": "4.793",
+   "note": "DONE"
+  }
+ ],
+ "ble_gaps": [
+  {
+   "mac_gap_s": 3.0,
+   "xrp_t_before": 137.819,
+   "xrp_t_after": 140.793,
+   "xrp_kept_running": true,
+   "v_before": 4.41,
+   "vmin_before": 4.376
+  },
+  {
+   "mac_gap_s": 3.0,
+   "xrp_t_before": 1006.677,
+   "xrp_t_after": 1009.671,
+   "xrp_kept_running": true,
+   "v_before": 4.803,
+   "vmin_before": 4.632
+  }
+ ],
+ "bridge_events": [
+  [
+   "13:47:41.547",
+   "STOP mode    : off (timeout 1500 ms)"
+  ],
+  [
+   "13:49:16.618",
+   "[01:53:58.775] WARN weak signal: RSSI -103 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "13:53:01.647",
+   "[01:57:43.866] WARN weak signal: RSSI -86 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "13:58:07.042",
+   "[02:02:49.248] WARN weak signal: RSSI -86 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "13:59:23.097",
+   "[02:04:05.280] WARN weak signal: RSSI -89 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "14:05:55.764",
+   "[02:10:37.940] WARN weak signal: RSSI -91 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "14:06:42.735",
+   "[02:11:24.960] WARN weak signal: RSSI -87 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "14:07:20.836",
+   "[02:12:02.976] WARN weak signal: RSSI -87 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "14:07:57.487",
+   "STOP/reboot  : 2 STOPs sent, 2 cycles completed, 0 failed, reconnect time min 4074 / avg 5589 / max 7104 ms"
+  ],
+  [
+   "14:08:07.111",
+   "[02:12:49.246] WARN weak signal: RSSI -113 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "14:09:00.855",
+   "[02:13:43.025] WARN weak signal: RSSI -107 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "14:09:41.574",
+   "[02:14:23.794] WARN weak signal: RSSI -104 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "14:10:33.939",
+   "[02:15:16.072] WARN weak signal: RSSI -89 dBm - drops are likely below about -90 dBm"
+  ]
+ ],
+ "rssi": {
+  "all": {
+   "n": 5744,
+   "mean": -65.3,
+   "median": -64,
+   "p5": -75,
+   "min": -116,
+   "below_-90": 0.002
+  },
+  "motors_on": {
+   "n": 2675,
+   "mean": -64.6,
+   "median": -64,
+   "p5": -74,
+   "min": -103,
+   "below_-90": 0.0
+  },
+  "motors_off": {
+   "n": 2067,
+   "mean": -64.7,
+   "median": -63,
+   "p5": -74,
+   "min": -106,
+   "below_-90": 0.001
+  },
+  "motors_off_by_rest_voltage": {
+   "5.0": {
+    "n": 80,
+    "mean": -61.8,
+    "median": -61,
+    "p5": -67,
+    "min": -77,
+    "below_-90": 0.0
+   },
+   "4.9": {
+    "n": 839,
+    "mean": -63.2,
+    "median": -62,
+    "p5": -72,
+    "min": -83,
+    "below_-90": 0.0
+   },
+   "4.8": {
+    "n": 1068,
+    "mean": -66.0,
+    "median": -65,
+    "p5": -76,
+    "min": -106,
+    "below_-90": 0.003
+   },
+   "4.6": {
+    "n": 23,
+    "mean": -62.3,
+    "median": -60,
+    "p5": -70,
+    "min": -75,
+    "below_-90": 0.0
+   },
+   "4.5": {
+    "n": 9,
+    "mean": -64.4,
+    "median": -64,
+    "p5": -72,
+    "min": -72,
+    "below_-90": 0.0
+   },
+   "4.4": {
+    "n": 28,
+    "mean": -65.7,
+    "median": -62,
+    "p5": -82,
+    "min": -87,
+    "below_-90": 0.0
+   },
+   "4.3": {
+    "n": 13,
+    "mean": -69,
+    "median": -71,
+    "p5": -79,
+    "min": -79,
+    "below_-90": 0.0
+   },
+   "4.2": {
+    "n": 7,
+    "mean": -60.4,
+    "median": -60,
+    "p5": -64,
+    "min": -64,
+    "below_-90": 0.0
+   }
+  }
+ }
+}

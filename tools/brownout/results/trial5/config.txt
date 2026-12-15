@@ -1,0 +1,3 @@
+cfg: LOAD_MODE='spin';MAX_RUN_S=480
+rssi_ms: 250
+note: on blocks, steady spin (no reversals) - RSSI vs motors

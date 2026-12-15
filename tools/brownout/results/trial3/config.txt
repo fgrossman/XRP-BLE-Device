@@ -1,0 +1,3 @@
+cfg: 
+rssi_ms: 250
+note: on blocks (wheels free), reversal load, rssi 250ms

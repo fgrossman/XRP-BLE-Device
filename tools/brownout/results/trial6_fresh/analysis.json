@@ -1,0 +1,220 @@
+{
+ "folder": "results/trial6_fresh",
+ "config": "cfg: \nrssi_ms: 250\nnote: XRP-8ae2d, FRESH batteries, on blocks, reversal load (same as trial 3/4)",
+ "xrp": {
+  "summary_rows": 857,
+  "bad_rows": 0,
+  "boots": [
+   "38910"
+  ],
+  "duration_s": 901.3,
+  "max_gap_between_rows_s": 1.31,
+  "rest_v_first_min": 5.754,
+  "rest_v_last_min": 5.389,
+  "lowest_v": 3.986,
+  "max_txq": 46,
+  "conns_seen": [
+   1
+  ]
+ },
+ "xrp_events": [
+  {
+   "boot": "38910",
+   "t": 0.0,
+   "v": "",
+   "vmin": "",
+   "note": "START reset_cause=3 chip_reset=0x10000 wd_reason=0x2 uptime_ms=38949 freq=125000000"
+  }
+ ],
+ "ble_gaps": [],
+ "bridge_events": [
+  [
+   "13:26:54.068",
+   "STOP mode    : off (timeout 1500 ms)"
+  ],
+  [
+   "13:28:55.099",
+   "[01:33:37.330] WARN weak signal: RSSI -97 dBm - drops are likely below about -90 dBm"
+  ],
+  [
+   "13:42:11.160",
+   "[01:46:53.356] INFO STOP sent (console command) - XRP should reboot and the bridge will reconnect"
+  ],
+  [
+   "13:42:13.239",
+   "[01:46:55.397] INFO link dropped 2040 ms after STOP (expected - XRP rebooting): HCI 0x08 Connection (supervision) timeout"
+  ],
+  [
+   "13:42:15.217",
+   "[01:46:57.418] INFO CONNECTED to XRP-8ae2d - bridging (connect+discovery 1678 ms)"
+  ],
+  [
+   "13:42:15.217",
+   "[01:46:57.430] INFO STOP/reboot cycle complete in 4074 ms:"
+  ],
+  [
+   "13:42:15.217",
+   "[01:46:57.430] INFO   STOP -> link dropped      2040 ms  (HCI 0x08 Connection (supervision) timeout)"
+  ],
+  [
+   "13:42:21.332",
+   "STOP/reboot  : 2 STOPs sent, 2 cycles completed, 0 failed, reconnect time min 4074 / avg 5589 / max 7104 ms"
+  ]
+ ],
+ "rssi": {
+  "all": {
+   "n": 4339,
+   "mean": -55.6,
+   "median": -56,
+   "p5": -61,
+   "min": -97,
+   "below_-90": 0.0
+  },
+  "motors_on": {
+   "n": 2033,
+   "mean": -55.8,
+   "median": -56,
+   "p5": -61,
+   "min": -97,
+   "below_-90": 0.0
+  },
+  "motors_off": {
+   "n": 1571,
+   "mean": -55.6,
+   "median": -56,
+   "p5": -61,
+   "min": -72,
+   "below_-90": 0.0
+  },
+  "motors_off_by_rest_voltage": {
+   "5.9": {
+    "n": 8,
+    "mean": -58.5,
+    "median": -58,
+    "p5": -62,
+    "min": -62,
+    "below_-90": 0.0
+   },
+   "5.8": {
+    "n": 130,
+    "mean": -59.1,
+    "median": -59,
+    "p5": -63,
+    "min": -72,
+    "below_-90": 0.0
+   },
+   "5.7": {
+    "n": 170,
+    "mean": -58.7,
+    "median": -59,
+    "p5": -63,
+    "min": -66,
+    "below_-90": 0.0
+   },
+   "5.6": {
+    "n": 318,
+    "mean": -55.4,
+    "median": -56,
+    "p5": -61,
+    "min": -63,
+    "below_-90": 0.0
+   },
+   "5.5": {
+    "n": 435,
+    "mean": -54.4,
+    "median": -54,
+    "p5": -60,
+    "min": -63,
+    "below_-90": 0.0
+   },
+   "5.4": {
+    "n": 429,
+    "mean": -54.5,
+    "median": -54,
+    "p5": -60,
+    "min": -62,
+    "below_-90": 0.0
+   },
+   "5.3": {
+    "n": 11,
+    "mean": -55.5,
+    "median": -55,
+    "p5": -61,
+    "min": -61,
+    "below_-90": 0.0
+   },
+   "5.2": {
+    "n": 9,
+    "mean": -57.6,
+    "median": -57,
+    "p5": -61,
+    "min": -61,
+    "below_-90": 0.0
+   },
+   "5.1": {
+    "n": 8,
+    "mean": -59.9,
+    "median": -58,
+    "p5": -68,
+    "min": -68,
+    "below_-90": 0.0
+   },
+   "5.0": {
+    "n": 9,
+    "mean": -56.9,
+    "median": -58,
+    "p5": -62,
+    "min": -62,
+    "below_-90": 0.0
+   },
+   "4.9": {
+    "n": 11,
+    "mean": -55.5,
+    "median": -55,
+    "p5": -61,
+    "min": -61,
+    "below_-90": 0.0
+   },
+   "4.8": {
+    "n": 9,
+    "mean": -60.3,
+    "median": -61,
+    "p5": -64,
+    "min": -64,
+    "below_-90": 0.0
+   },
+   "4.7": {
+    "n": 9,
+    "mean": -54.4,
+    "median": -54,
+    "p5": -60,
+    "min": -60,
+    "below_-90": 0.0
+   },
+   "4.6": {
+    "n": 3,
+    "mean": -54,
+    "median": -54,
+    "p5": -57,
+    "min": -57,
+    "below_-90": 0.0
+   },
+   "4.5": {
+    "n": 9,
+    "mean": -54,
+    "median": -54,
+    "p5": -59,
+    "min": -59,
+    "below_-90": 0.0
+   },
+   "4.2": {
+    "n": 3,
+    "mean": -57,
+    "median": -56,
+    "p5": -60,
+    "min": -60,
+    "below_-90": 0.0
+   }
+  }
+ }
+}

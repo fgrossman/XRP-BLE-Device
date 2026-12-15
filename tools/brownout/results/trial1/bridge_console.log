@@ -1,0 +1,291 @@
+11:04:01.387 [00:08:23.641] INFO host opened the bridge serial port (XRPWeb connected, 115200 baud)
+11:04:01.387 stopmode off
+11:04:01.387 stopmode off
+11:04:02.311 diag on
+11:04:02.311 [00:08:24.667] INFO diagnostic mode ON
+11:04:03.349 status
+11:04:03.349 XRP BLE Bridge 1.0.0, up 505 s, free heap 124944
+11:04:03.350 BLE link     : CONNECTED
+11:04:03.350 Target       : XRP-8ae2d
+11:04:03.350 Connected to : XRP-8ae2d [28:cd:c1:0f:b3:79] for 151 s
+11:04:03.350 RSSI         : -59 dBm
+11:04:03.350 Link params  : interval 30.00 ms, latency 0, supervision 2000 ms, MTU 247
+11:04:03.351 Data channel : yes (XPP)
+11:04:03.351 Host buffer  : 0 bytes waiting for the XRP
+11:04:03.351 USB serial   : 1B4F:0046, bridge port OPEN by host, console port open
+11:04:03.351 STOP mode    : off (timeout 1500 ms)
+11:04:03.456 Settings     : diag on, trace off, hold on, autoconnect on, LED GPIO 48
+11:04:03.457 BLE params   : mtu 247, interval 15-30 ms, supervision 2000 ms, connect timeout 5000 ms
+11:04:03.766 [00:08:26.099] DIAG up 152s rssi -57 | to XRP 10211 B, 0 xpp | from XRP 3360 B, 267 xpp | writes 68 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:08.824 [00:08:31.100] DIAG up 157s rssi -57 | to XRP 13687 B, 0 xpp | from XRP 3522 B, 269 xpp | writes 89 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:13.794 [00:08:36.101] DIAG up 162s rssi -67 | to XRP 18276 B, 0 xpp | from XRP 3755 B, 272 xpp | writes 114 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:18.853 [00:08:41.102] DIAG up 167s rssi -62 | to XRP 18314 B, 0 xpp | from XRP 4034 B, 275 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:23.838 [00:08:46.103] DIAG up 172s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 4299 B, 277 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:28.795 [00:08:51.104] DIAG up 177s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 4579 B, 280 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:33.854 [00:08:56.106] DIAG up 182s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 4799 B, 282 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:38.836 [00:09:01.107] DIAG up 187s rssi -48 | to XRP 18314 B, 0 xpp | from XRP 5099 B, 287 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:43.810 [00:09:06.108] DIAG up 192s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 5399 B, 292 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:48.776 [00:09:11.109] DIAG up 197s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 5679 B, 295 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:53.828 [00:09:16.110] DIAG up 202s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 5959 B, 298 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:04:58.790 [00:09:21.111] DIAG up 207s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 6239 B, 301 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:03.853 [00:09:26.112] DIAG up 212s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 6509 B, 303 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:08.798 [00:09:31.113] DIAG up 217s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 6789 B, 306 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:13.870 [00:09:36.114] DIAG up 222s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 7079 B, 310 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:18.845 [00:09:41.115] DIAG up 227s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 7379 B, 315 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:23.805 [00:09:46.116] DIAG up 232s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 7659 B, 318 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:28.777 [00:09:51.117] DIAG up 237s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 7939 B, 321 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:33.847 [00:09:56.118] DIAG up 242s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 8219 B, 324 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:38.810 [00:10:01.118] DIAG up 247s rssi -63 | to XRP 18314 B, 0 xpp | from XRP 8439 B, 326 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:43.781 [00:10:06.120] DIAG up 252s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 8779 B, 330 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:48.847 [00:10:11.121] DIAG up 257s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 9019 B, 334 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:53.805 [00:10:16.122] DIAG up 262s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 9319 B, 339 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:05:58.778 [00:10:21.123] DIAG up 267s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 9613 B, 343 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:03.840 [00:10:26.124] DIAG up 272s rssi -62 | to XRP 18314 B, 0 xpp | from XRP 9898 B, 346 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:08.782 [00:10:31.125] DIAG up 277s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 10183 B, 349 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:13.876 [00:10:36.126] DIAG up 282s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 10468 B, 352 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:18.826 [00:10:41.127] DIAG up 287s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 10763 B, 356 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:23.796 [00:10:46.128] DIAG up 292s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 11068 B, 361 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:28.852 [00:10:51.129] DIAG up 297s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 11373 B, 366 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:33.828 [00:10:56.130] DIAG up 302s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 11658 B, 369 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:38.872 [00:11:01.131] DIAG up 307s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 11943 B, 372 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:43.837 [00:11:06.132] DIAG up 312s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 12228 B, 375 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:48.813 [00:11:11.133] DIAG up 317s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 12513 B, 378 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:53.881 [00:11:16.134] DIAG up 322s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 12767 B, 383 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:06:58.829 [00:11:21.135] DIAG up 327s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 13062 B, 387 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:03.809 [00:11:26.136] DIAG up 332s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 13347 B, 390 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:08.871 [00:11:31.137] DIAG up 337s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 13642 B, 394 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:13.842 [00:11:36.138] DIAG up 342s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 13917 B, 396 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:18.899 [00:11:41.139] DIAG up 347s rssi -64 | to XRP 18314 B, 0 xpp | from XRP 14202 B, 399 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:23.869 [00:11:46.140] DIAG up 352s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 14487 B, 402 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:28.845 [00:11:51.141] DIAG up 357s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 14792 B, 407 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:33.808 [00:11:56.142] DIAG up 362s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 15097 B, 412 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:38.885 [00:12:01.143] DIAG up 367s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 15392 B, 416 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:43.860 [00:12:06.144] DIAG up 372s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 15677 B, 419 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:48.821 [00:12:11.145] DIAG up 377s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 15962 B, 422 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:53.801 [00:12:16.146] DIAG up 382s rssi -61 | to XRP 18314 B, 0 xpp | from XRP 16247 B, 425 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:07:58.856 [00:12:21.147] DIAG up 387s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 16532 B, 428 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:03.827 [00:12:26.148] DIAG up 392s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 16827 B, 432 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:08.891 [00:12:31.149] DIAG up 397s rssi -63 | to XRP 18314 B, 0 xpp | from XRP 17132 B, 437 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:13.856 [00:12:36.150] DIAG up 402s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 17366 B, 440 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:18.807 [00:12:41.152] DIAG up 407s rssi -66 | to XRP 18314 B, 0 xpp | from XRP 17641 B, 442 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:23.869 [00:12:46.153] DIAG up 412s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 17926 B, 445 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:28.825 [00:12:51.154] DIAG up 417s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 18211 B, 448 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:33.900 [00:12:56.155] DIAG up 422s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 18486 B, 450 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:38.854 [00:13:01.156] DIAG up 427s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 18771 B, 453 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:43.831 [00:13:06.157] DIAG up 432s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 19056 B, 456 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:48.885 [00:13:11.158] DIAG up 437s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 19341 B, 459 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:53.865 [00:13:16.159] DIAG up 442s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 19626 B, 462 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:08:58.846 [00:13:21.160] DIAG up 447s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 19901 B, 464 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:03.865 [00:13:26.161] DIAG up 452s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 20196 B, 468 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:08.924 [00:13:31.162] DIAG up 457s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 20491 B, 472 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:13.911 [00:13:36.163] DIAG up 462s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 20796 B, 477 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:18.915 [00:13:41.164] DIAG up 467s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 21081 B, 480 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:23.887 [00:13:46.165] DIAG up 472s rssi -75 | to XRP 18314 B, 0 xpp | from XRP 21386 B, 485 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:28.852 [00:13:51.166] DIAG up 477s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 21661 B, 487 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:33.915 [00:13:56.167] DIAG up 482s rssi -66 | to XRP 18314 B, 0 xpp | from XRP 21946 B, 490 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:38.853 [00:14:01.168] DIAG up 487s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 22231 B, 493 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:43.829 [00:14:06.169] DIAG up 492s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 22475 B, 497 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:48.879 [00:14:11.170] DIAG up 497s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 22760 B, 500 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:53.837 [00:14:16.171] DIAG up 502s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 23035 B, 502 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:09:58.922 [00:14:21.172] DIAG up 507s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 23340 B, 507 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:03.879 [00:14:26.173] DIAG up 512s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 23625 B, 510 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:08.830 [00:14:31.174] DIAG up 517s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 23900 B, 512 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:13.876 [00:14:36.175] DIAG up 522s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 24205 B, 517 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:18.891 [00:14:41.176] DIAG up 527s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 24510 B, 522 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:23.939 [00:14:46.177] DIAG up 532s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 24805 B, 526 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:28.925 [00:14:51.178] DIAG up 537s rssi -61 | to XRP 18314 B, 0 xpp | from XRP 25080 B, 528 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:33.889 [00:14:56.179] DIAG up 542s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 25365 B, 531 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:38.880 [00:15:01.180] DIAG up 547s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 25650 B, 534 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:43.888 [00:15:06.181] DIAG up 552s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 25935 B, 537 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:48.900 [00:15:11.182] DIAG up 557s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 26230 B, 541 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:53.877 [00:15:16.183] DIAG up 562s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 26535 B, 546 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:10:58.856 [00:15:21.183] DIAG up 567s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 26769 B, 549 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:03.914 [00:15:26.185] DIAG up 572s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 27054 B, 552 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:08.937 [00:15:31.186] DIAG up 577s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 27349 B, 556 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:13.952 [00:15:36.187] DIAG up 582s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 27624 B, 558 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:18.949 [00:15:41.188] DIAG up 587s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 27909 B, 561 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:23.934 [00:15:46.189] DIAG up 592s rssi -61 | to XRP 18314 B, 0 xpp | from XRP 28204 B, 565 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:28.914 [00:15:51.190] DIAG up 597s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 28509 B, 570 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:33.923 [00:15:56.191] DIAG up 602s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 28794 B, 573 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:38.935 [00:16:01.192] DIAG up 607s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 29089 B, 577 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:43.905 [00:16:06.193] DIAG up 612s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 29364 B, 579 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:48.926 [00:16:11.194] DIAG up 617s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 29649 B, 582 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:53.881 [00:16:16.195] DIAG up 622s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 29944 B, 586 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:11:58.914 [00:16:21.196] DIAG up 627s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 30249 B, 591 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:03.917 [00:16:26.197] DIAG up 632s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 30554 B, 596 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:08.922 [00:16:31.198] DIAG up 637s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 30839 B, 599 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:13.937 [00:16:36.199] DIAG up 642s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 31114 B, 601 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:18.963 [00:16:41.200] DIAG up 647s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 31399 B, 604 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:23.866 [00:16:46.201] DIAG up 652s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 31684 B, 607 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:28.945 [00:16:51.202] DIAG up 657s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 31938 B, 612 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:33.918 [00:16:56.203] DIAG up 662s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 32233 B, 616 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:38.907 [00:17:01.204] DIAG up 667s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 32518 B, 619 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:43.934 [00:17:06.205] DIAG up 672s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 32803 B, 622 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:48.957 [00:17:11.206] DIAG up 677s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 33088 B, 625 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:53.875 [00:17:16.207] DIAG up 682s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 33363 B, 627 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:12:58.894 [00:17:21.208] DIAG up 687s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 33668 B, 632 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:03.897 [00:17:26.209] DIAG up 692s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 33973 B, 637 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:04.866 [00:17:27.209] WARN weak signal: RSSI -102 dBm - drops are likely below about -90 dBm
+11:13:08.899 [00:17:31.210] DIAG up 697s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 34278 B, 642 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:13.901 [00:17:36.211] DIAG up 702s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 34553 B, 644 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:18.908 [00:17:41.212] DIAG up 707s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 34838 B, 647 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:23.917 [00:17:46.213] DIAG up 712s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 35123 B, 650 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:28.923 [00:17:51.214] DIAG up 717s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 35408 B, 653 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:33.958 [00:17:56.215] DIAG up 722s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 35703 B, 657 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:38.960 [00:18:01.216] DIAG up 727s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 35998 B, 661 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:43.933 [00:18:06.217] DIAG up 732s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 36242 B, 665 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:48.926 [00:18:11.218] DIAG up 737s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 36527 B, 668 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:53.933 [00:18:16.219] DIAG up 742s rssi -64 | to XRP 18314 B, 0 xpp | from XRP 36802 B, 670 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:13:58.929 [00:18:21.220] DIAG up 747s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 37087 B, 673 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:03.945 [00:18:26.221] DIAG up 752s rssi -61 | to XRP 18314 B, 0 xpp | from XRP 37372 B, 676 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:08.948 [00:18:31.222] DIAG up 757s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 37677 B, 681 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:13.923 [00:18:36.223] DIAG up 762s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 37962 B, 684 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:18.946 [00:18:41.224] DIAG up 767s rssi -61 | to XRP 18314 B, 0 xpp | from XRP 38257 B, 688 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:23.984 [00:18:46.225] DIAG up 772s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 38542 B, 691 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:28.978 [00:18:51.226] DIAG up 777s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 38827 B, 694 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:33.894 [00:18:56.227] DIAG up 782s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 39102 B, 696 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:38.927 [00:19:01.228] DIAG up 787s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 39397 B, 700 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:43.899 [00:19:06.229] DIAG up 792s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 39692 B, 704 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:48.994 [00:19:11.230] DIAG up 797s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 39997 B, 709 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:53.952 [00:19:16.231] DIAG up 802s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 40292 B, 713 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:14:58.895 [00:19:21.232] DIAG up 807s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 40577 B, 716 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:03.976 [00:19:26.233] DIAG up 812s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 40862 B, 719 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:08.948 [00:19:31.233] DIAG up 817s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 41086 B, 721 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:13.953 [00:19:36.235] DIAG up 822s rssi -68 | to XRP 18314 B, 0 xpp | from XRP 41371 B, 724 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:18.946 [00:19:41.236] DIAG up 827s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 41656 B, 727 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:23.949 [00:19:46.237] DIAG up 832s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 41941 B, 730 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:28.963 [00:19:51.238] DIAG up 837s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 42236 B, 734 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:33.942 [00:19:56.239] DIAG up 842s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 42521 B, 737 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:38.935 [00:20:01.240] DIAG up 847s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 42796 B, 739 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:43.906 [00:20:06.241] DIAG up 852s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 43101 B, 744 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:46.892 [00:20:09.241] WARN weak signal: RSSI -104 dBm - drops are likely below about -90 dBm
+11:15:49.006 [00:20:11.242] DIAG up 857s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 43396 B, 748 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:53.980 [00:20:16.243] DIAG up 862s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 43691 B, 752 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:15:58.968 [00:20:21.244] DIAG up 867s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 43966 B, 754 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:03.968 [00:20:26.245] DIAG up 872s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 44261 B, 758 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:08.994 [00:20:31.246] DIAG up 877s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 44546 B, 761 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:14.003 [00:20:36.247] DIAG up 882s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 44831 B, 764 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:19.005 [00:20:41.248] DIAG up 887s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 45116 B, 767 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:23.926 [00:20:46.249] DIAG up 892s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 45411 B, 771 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:29.004 [00:20:51.250] DIAG up 897s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 45706 B, 775 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:33.962 [00:20:56.251] DIAG up 902s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 45991 B, 778 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:38.967 [00:21:01.252] DIAG up 907s rssi -63 | to XRP 18314 B, 0 xpp | from XRP 46225 B, 781 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:43.936 [00:21:06.253] DIAG up 912s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 46510 B, 784 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:48.910 [00:21:11.254] DIAG up 917s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 46785 B, 786 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:54.001 [00:21:16.255] DIAG up 922s rssi -65 | to XRP 18314 B, 0 xpp | from XRP 47080 B, 790 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:16:59.000 [00:21:21.256] DIAG up 927s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 47375 B, 794 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:03.953 [00:21:26.257] DIAG up 932s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 47670 B, 798 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:08.934 [00:21:31.258] DIAG up 937s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 47965 B, 802 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:14.009 [00:21:36.259] DIAG up 942s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 48240 B, 804 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:19.017 [00:21:41.260] DIAG up 947s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 48525 B, 807 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:23.998 [00:21:46.261] DIAG up 952s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 48810 B, 810 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:28.931 [00:21:51.262] DIAG up 957s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 49115 B, 815 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:33.981 [00:21:56.263] DIAG up 962s rssi -61 | to XRP 18314 B, 0 xpp | from XRP 49420 B, 820 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:38.930 [00:22:01.264] DIAG up 967s rssi -63 | to XRP 18314 B, 0 xpp | from XRP 49715 B, 824 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:44.001 [00:22:06.265] DIAG up 972s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 50000 B, 827 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:48.943 [00:22:11.266] DIAG up 977s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 50285 B, 830 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:53.958 [00:22:16.267] DIAG up 982s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 50560 B, 832 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:17:58.995 [00:22:21.268] DIAG up 987s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 50855 B, 836 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:03.931 [00:22:26.269] DIAG up 992s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 51099 B, 840 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:09.025 [00:22:31.270] DIAG up 997s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 51384 B, 843 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:14.026 [00:22:36.271] DIAG up 1002s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 51669 B, 846 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:19.022 [00:22:41.272] DIAG up 1007s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 51954 B, 849 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:24.010 [00:22:46.273] DIAG up 1012s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 52239 B, 852 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:28.935 [00:22:51.274] DIAG up 1017s rssi -65 | to XRP 18314 B, 0 xpp | from XRP 52524 B, 855 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:33.986 [00:22:56.275] DIAG up 1022s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 52829 B, 860 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:38.989 [00:23:01.276] DIAG up 1027s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 53124 B, 864 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:44.002 [00:23:06.277] DIAG up 1032s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 53429 B, 869 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:49.021 [00:23:11.278] DIAG up 1037s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 53714 B, 872 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:54.013 [00:23:16.279] DIAG up 1042s rssi -62 | to XRP 18314 B, 0 xpp | from XRP 53989 B, 874 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:18:59.041 [00:23:21.280] DIAG up 1047s rssi -70 | to XRP 18314 B, 0 xpp | from XRP 54274 B, 877 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:04.023 [00:23:26.281] DIAG up 1052s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 54559 B, 880 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:08.995 [00:23:31.282] DIAG up 1057s rssi -48 | to XRP 18314 B, 0 xpp | from XRP 54854 B, 884 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:13.972 [00:23:36.283] DIAG up 1062s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 55139 B, 887 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:18.992 [00:23:41.284] DIAG up 1067s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 55383 B, 891 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:24.013 [00:23:46.285] DIAG up 1072s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 55658 B, 893 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:29.003 [00:23:51.286] DIAG up 1077s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 55943 B, 896 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:34.041 [00:23:56.287] DIAG up 1082s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 56218 B, 898 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:39.033 [00:24:01.288] DIAG up 1087s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 56523 B, 903 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:43.987 [00:24:06.289] DIAG up 1092s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 56828 B, 908 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:49.038 [00:24:11.290] DIAG up 1097s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 57123 B, 912 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:54.026 [00:24:16.291] DIAG up 1102s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 57408 B, 915 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:19:59.005 [00:24:21.292] DIAG up 1107s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 57693 B, 918 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:04.009 [00:24:26.293] DIAG up 1112s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 57978 B, 921 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:09.021 [00:24:31.294] DIAG up 1117s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 58253 B, 923 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:13.983 [00:24:36.295] DIAG up 1122s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 58548 B, 927 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:18.990 [00:24:41.296] DIAG up 1127s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 58833 B, 930 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:23.953 [00:24:46.297] DIAG up 1132s rssi -66 | to XRP 18314 B, 0 xpp | from XRP 59128 B, 934 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:28.980 [00:24:51.298] DIAG up 1137s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 59423 B, 938 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:34.006 [00:24:56.299] DIAG up 1142s rssi -65 | to XRP 18314 B, 0 xpp | from XRP 59647 B, 940 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:39.027 [00:25:01.300] DIAG up 1147s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 59932 B, 943 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:44.045 [00:25:06.301] DIAG up 1152s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 60217 B, 946 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:49.011 [00:25:11.302] DIAG up 1157s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 60512 B, 950 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:54.014 [00:25:16.303] DIAG up 1162s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 60797 B, 953 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:20:59.041 [00:25:21.304] DIAG up 1167s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 61086 B, 956 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:03.974 [00:25:26.305] DIAG up 1172s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 61376 B, 959 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:09.040 [00:25:31.306] DIAG up 1177s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 61666 B, 962 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:14.021 [00:25:36.307] DIAG up 1182s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 61956 B, 965 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:19.004 [00:25:41.308] DIAG up 1187s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 62256 B, 969 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:23.993 [00:25:46.309] DIAG up 1192s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 62566 B, 974 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:28.988 [00:25:51.310] DIAG up 1197s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 62866 B, 978 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:34.077 [00:25:56.311] DIAG up 1202s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 63166 B, 982 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:38.967 [00:26:01.312] DIAG up 1207s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 63446 B, 984 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:43.982 [00:26:06.312] DIAG up 1212s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 63674 B, 986 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:49.014 [00:26:11.313] DIAG up 1217s rssi -56 | to XRP 18314 B, 0 xpp | from XRP 63964 B, 989 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:54.009 [00:26:16.315] DIAG up 1222s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 64254 B, 992 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:21:59.027 [00:26:21.316] DIAG up 1227s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 64554 B, 996 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:04.038 [00:26:26.317] DIAG up 1232s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 64854 B, 1000 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:09.060 [00:26:31.318] DIAG up 1237s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 65154 B, 1004 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:14.079 [00:26:36.319] DIAG up 1242s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 65444 B, 1007 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:19.081 [00:26:41.320] DIAG up 1247s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 65724 B, 1009 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:24.024 [00:26:46.321] DIAG up 1252s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 66024 B, 1013 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:29.033 [00:26:51.322] DIAG up 1257s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 66334 B, 1018 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:34.055 [00:26:56.323] DIAG up 1262s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 66634 B, 1022 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:39.077 [00:27:01.324] DIAG up 1267s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 66934 B, 1026 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:43.999 [00:27:06.325] DIAG up 1272s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 67224 B, 1029 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:48.982 [00:27:11.326] DIAG up 1277s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 67514 B, 1032 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:54.061 [00:27:16.327] DIAG up 1282s rssi -54 | to XRP 18314 B, 0 xpp | from XRP 67794 B, 1034 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:22:59.059 [00:27:21.328] DIAG up 1287s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 68094 B, 1038 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:04.069 [00:27:26.329] DIAG up 1292s rssi -51 | to XRP 18314 B, 0 xpp | from XRP 68384 B, 1041 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:09.059 [00:27:31.330] DIAG up 1297s rssi -49 | to XRP 18314 B, 0 xpp | from XRP 68622 B, 1044 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:14.075 [00:27:36.331] DIAG up 1302s rssi -58 | to XRP 18314 B, 0 xpp | from XRP 68912 B, 1047 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:19.008 [00:27:41.332] DIAG up 1307s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 69212 B, 1051 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:24.029 [00:27:46.333] DIAG up 1312s rssi -61 | to XRP 18314 B, 0 xpp | from XRP 69502 B, 1054 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:29.039 [00:27:51.334] DIAG up 1317s rssi -63 | to XRP 18314 B, 0 xpp | from XRP 69782 B, 1056 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:34.026 [00:27:56.335] DIAG up 1322s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 70072 B, 1059 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:39.020 [00:28:01.336] DIAG up 1327s rssi -53 | to XRP 18314 B, 0 xpp | from XRP 70382 B, 1064 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:44.016 [00:28:06.337] DIAG up 1332s rssi -66 | to XRP 18314 B, 0 xpp | from XRP 70692 B, 1069 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:49.025 [00:28:11.338] DIAG up 1337s rssi -50 | to XRP 18314 B, 0 xpp | from XRP 70982 B, 1072 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:54.009 [00:28:16.339] DIAG up 1342s rssi -59 | to XRP 18314 B, 0 xpp | from XRP 71272 B, 1075 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:23:59.052 [00:28:21.340] DIAG up 1347s rssi -55 | to XRP 18314 B, 0 xpp | from XRP 71552 B, 1077 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:04.069 [00:28:26.341] DIAG up 1352s rssi -60 | to XRP 18314 B, 0 xpp | from XRP 71852 B, 1081 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:09.050 [00:28:31.342] DIAG up 1357s rssi -57 | to XRP 18314 B, 0 xpp | from XRP 72152 B, 1085 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:14.058 [00:28:36.343] DIAG up 1362s rssi -52 | to XRP 18314 B, 0 xpp | from XRP 72462 B, 1090 xpp | writes 115 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:16.718 stats
+11:24:16.719 Traffic      : host->XRP 18314 bytes + 0 XPP packets | XRP->host 72537 bytes + 1091 XPP packets
+11:24:16.719 BLE rx       : 0 REPL notifications, 1270 REPL indications, 1091 data notifications
+11:24:16.719 BLE writes   : 115 ok-or-failed, 0 failed, avg 55 ms, max 90 ms
+11:24:16.719 Losses       : host bytes dropped 0, XRP bytes dropped 2270, rx queue overflows 0, bad XPP 0, possibly truncated 0
+11:24:16.719 Connections  : 2 attempts, 2 ok, 0 failed (last: -)
+11:24:16.719 Disconnects  : 1 total, 0 unexpected (last: HCI 0x16 Connection terminated by local host)
+11:24:16.719 STOP/reboot  : 0 STOPs sent, 0 cycles completed, 0 failed
+11:24:19.012 [00:28:41.344] DIAG up 1367s rssi -54 | to XRP 18319 B, 0 xpp | from XRP 72610 B, 1093 xpp | writes 117 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:24.086 [00:28:46.345] DIAG up 1372s rssi -54 | to XRP 18968 B, 0 xpp | from XRP 83999 B, 1096 xpp | writes 126 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:29.097 [00:28:51.346] DIAG up 1377s rssi -56 | to XRP 19552 B, 0 xpp | from XRP 96109 B, 1099 xpp | writes 134 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:34.031 [00:28:56.348] DIAG up 1382s rssi -59 | to XRP 20136 B, 0 xpp | from XRP 108419 B, 1102 xpp | writes 142 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:39.035 [00:29:01.349] DIAG up 1387s rssi -56 | to XRP 20209 B, 0 xpp | from XRP 111129 B, 1106 xpp | writes 143 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:44.085 [00:29:06.350] DIAG up 1392s rssi -55 | to XRP 20209 B, 0 xpp | from XRP 111159 B, 1109 xpp | writes 143 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:49.013 [00:29:11.350] DIAG up 1397s rssi -63 | to XRP 20209 B, 0 xpp | from XRP 111189 B, 1112 xpp | writes 143 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:54.104 [00:29:16.352] DIAG up 1402s rssi -55 | to XRP 20209 B, 0 xpp | from XRP 111229 B, 1116 xpp | writes 143 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:24:59.093 [00:29:21.353] DIAG up 1407s rssi -58 | to XRP 20209 B, 0 xpp | from XRP 111259 B, 1119 xpp | writes 143 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:04.046 [00:29:26.353] DIAG up 1412s rssi -60 | to XRP 20209 B, 0 xpp | from XRP 111289 B, 1122 xpp | writes 143 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:09.086 [00:29:31.355] DIAG up 1417s rssi -53 | to XRP 20793 B, 0 xpp | from XRP 122064 B, 1125 xpp | writes 151 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:14.095 [00:29:36.356] DIAG up 1422s rssi -57 | to XRP 21304 B, 0 xpp | from XRP 133743 B, 1127 xpp | writes 158 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:19.117 [00:29:41.357] DIAG up 1427s rssi -61 | to XRP 21304 B, 0 xpp | from XRP 133773 B, 1130 xpp | writes 158 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:24.115 [00:29:46.357] DIAG up 1432s rssi -54 | to XRP 21304 B, 0 xpp | from XRP 133803 B, 1133 xpp | writes 158 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:29.030 [00:29:51.359] DIAG up 1437s rssi -60 | to XRP 21304 B, 0 xpp | from XRP 133843 B, 1137 xpp | writes 158 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:34.053 [00:29:56.360] DIAG up 1442s rssi -58 | to XRP 21304 B, 0 xpp | from XRP 133873 B, 1140 xpp | writes 158 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:39.052 [00:30:01.360] DIAG up 1447s rssi -58 | to XRP 21304 B, 0 xpp | from XRP 133903 B, 1143 xpp | writes 158 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:44.025 [00:30:06.362] DIAG up 1452s rssi -58 | to XRP 21306 B, 0 xpp | from XRP 134065 B, 1147 xpp | writes 159 (max 90 ms, 0 failed) | dropped host 0 / xrp 2270
+11:25:44.341 stopmode auto
+11:25:44.342 stopmode auto

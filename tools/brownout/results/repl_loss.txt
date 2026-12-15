@@ -1,0 +1,1 @@
+12 rounds, 68.9 KB sent: 0 of 720 lines missing, 0 damaged lines; 0.00 bad lines per 10 KB; 0 of 12 rounds had errors

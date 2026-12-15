@@ -1,0 +1,3 @@
+cfg: 
+rssi_ms: 250
+note: XRP-8ae2d, FRESH batteries, on blocks, reversal load (same as trial 3/4)

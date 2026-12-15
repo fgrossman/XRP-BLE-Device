@@ -1,0 +1,229 @@
+<title>XRP Brownout Findings</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single reading column of findings, with full-width figures and tables; bench-instrument palette (graphite ink, scope amber trace, fault red). */
+:root {
+  --bg: #f6f7f8;
+  --surface: #ffffff;
+  --ink: #1b2026;
+  --muted: #5a6470;
+  --rule: #dde1e6;
+  --trace: #b05f00;
+  --trace-soft: rgba(176, 95, 0, 0.10);
+  --crit: #c0362c;
+  --crit-soft: rgba(192, 54, 44, 0.10);
+  --ok: #2f7d4f;
+  --cool: #3a6ea5;
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14181c; --surface: #1b2026; --ink: #e6e9ec; --muted: #9aa4ae; --rule: #2c333b;
+    --trace: #f0a73c; --trace-soft: rgba(240, 167, 60, 0.13); --crit: #ff6b5e; --crit-soft: rgba(255, 107, 94, 0.14);
+    --ok: #5cc28a; --cool: #7fb0e6; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14181c; --surface: #1b2026; --ink: #e6e9ec; --muted: #9aa4ae; --rule: #2c333b;
+  --trace: #f0a73c; --trace-soft: rgba(240, 167, 60, 0.13); --crit: #ff6b5e; --crit-soft: rgba(255, 107, 94, 0.14);
+  --ok: #5cc28a; --cool: #7fb0e6; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+.page { max-width: 860px; margin: 0 auto; padding-block: 40px 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 44px; }
+header { display: grid; gap: 12px; }
+.eyebrow { font-family: var(--font-data); font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(30px, 5vw, 42px); line-height: 1.1; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 24px; line-height: 1.2; margin: 0; text-wrap: balance; }
+h3 { font-size: 16px; font-weight: 600; margin: 0; }
+p { margin: 0; max-width: 68ch; }
+section { display: grid; gap: 16px; }
+.lede { font-size: 18px; max-width: 64ch; }
+.verdict { border-left: 3px solid var(--crit); background: var(--surface); padding: 18px 20px; display: grid; gap: 10px; }
+.verdict p { max-width: none; }
+.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.fig { background: var(--surface); border: 1px solid var(--rule); padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+.fig b { font-family: var(--font-data); font-weight: 500; font-size: 26px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.fig span { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.fig.crit b { color: var(--crit); }
+.fig.ok b { color: var(--ok); }
+ol.steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; max-width: 68ch; }
+figure { margin: 0; background: var(--surface); border: 1px solid var(--rule); padding: 16px; display: grid; gap: 10px; min-width: 0; }
+figcaption { color: var(--muted); font-size: 14px; max-width: 72ch; }
+.scroll { overflow-x: auto; }
+svg.chart { width: 100%; height: auto; min-width: 560px; display: block; }
+svg .grid { stroke: var(--rule); stroke-width: 1; }
+svg .axis { fill: var(--muted); font: 12px var(--font-data); }
+svg .label { fill: var(--ink); font: 12.5px var(--font-body); }
+svg .label.crit { fill: var(--crit); font-weight: 600; }
+svg .rowlabel { fill: var(--ink); font: 13px var(--font-body); }
+svg .val { fill: var(--ink); font: 12px var(--font-data); }
+svg .burst { fill: var(--trace-soft); }
+svg .danger { fill: var(--crit-soft); }
+svg .rest { fill: none; stroke: var(--muted); stroke-width: 2; }
+svg .hb { fill: none; stroke: var(--trace); stroke-width: 2; }
+svg .hbdot { fill: var(--trace); }
+svg .reset { stroke: var(--crit); stroke-width: 2; stroke-dasharray: 5 4; }
+svg .range { stroke: var(--muted); stroke-width: 2; }
+svg .med-off { fill: var(--cool); }
+svg .med-on { fill: var(--trace); }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14.5px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: var(--font-data); font-weight: 500; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+td.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pill { display: inline-block; font-size: 12.5px; padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
+.pill.crit { background: var(--crit-soft); color: var(--crit); }
+.pill.muted { background: var(--rule); color: var(--muted); }
+.pill.ok { background: rgba(47, 125, 79, 0.12); color: var(--ok); }
+.guide { display: grid; gap: 14px; }
+.case { background: var(--surface); border: 1px solid var(--rule); padding: 16px 18px; display: grid; gap: 8px; }
+.case .sig { font-family: var(--font-data); font-size: 13px; color: var(--muted); }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 68ch; }
+code { font-family: var(--font-data); font-size: 0.92em; background: var(--surface); border: 1px solid var(--rule); padding: 0 4px; border-radius: 3px; }
+.note { color: var(--muted); font-size: 14px; }
+@media (max-width: 520px) { body { font-size: 15px; } .lede { font-size: 16.5px; } }
+</style>
+
+<main class="page">
+  <header>
+    <div class="eyebrow">XRP-8ae2d · Beta controller (RP2040, Pico W radio) · plus XRP-cd040 (RP2350) · 24 Nov 2026</div>
+    <h1>Bluetooth drops under motor load are the whole XRP resetting</h1>
+    <p class="lede">We drained a set of low AA batteries while an ESP32-S3 bridge held the Bluetooth link and logged it, and the XRP logged its own voltage and timestamps to flash. Every one of the 13 drops we caught was a brownout reset of the robot itself, triggered by motor current. The radio and the processor went down together. Signal strength was never the cause. A control run on the same robot with fresh batteries had no resets, and neither did an RP2350 XRP.</p>
+  </header>
+
+  <section class="verdict" aria-label="Answer to the test question">
+    <h2>Does the Bluetooth radio brown out before the processor?</h2>
+    <p><strong>No, not in any way that matters.</strong> With a 100&nbsp;ms heartbeat, the last heartbeat that reached the bridge was always the second-to-last one the XRP wrote to flash, 66–120&nbsp;ms before the end. That gap is the normal send delay (50&nbsp;ms output batching plus the 30&nbsp;ms connection interval). The program never kept running after Bluetooth went silent. When the battery sags far enough, the RP2040 takes a power-on reset, and the radio stops with it.</p>
+  </section>
+
+  <section aria-label="Key figures">
+    <div class="figures">
+      <div class="fig crit"><b>13 / 13</b><span>drops under motor load were full XRP resets</span></div>
+      <div class="fig crit"><b>12 / 12</b><span>resets read back as power-on/brownout (<code>HAD_POR</code>), never the watchdog</span></div>
+      <div class="fig"><b>≤ 120 ms</b><span>longest the processor outlived the last Bluetooth packet (one heartbeat in flight)</span></div>
+      <div class="fig ok"><b>0</b><span>resets in 35 min of the same harsh load with fresh cells, or on the RP2350 XRP</span></div>
+      <div class="fig"><b>−54 dBm</b><span>median signal at ~1–2 m with motors on and off; no sample below −73 dBm in 1,900</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What happens in a drop</h2>
+    <ol class="steps">
+      <li>A motor starts or reverses. Its inrush current is several times the running current.</li>
+      <li>On a weak battery, the pack voltage collapses for a few milliseconds.</li>
+      <li>The RP2040 gets a power-on reset, and the radio stops transmitting at the same moment.</li>
+      <li>The Bluetooth central hears nothing until its supervision timeout runs out (2&nbsp;s on the bridge) and declares the link lost.</li>
+      <li>The XRP reboots, is advertising again about a second later, and <code>main.py</code> starts the saved program. Here that was <code>/dashboard1.blocks</code>. The program the user was running, and its state, are gone.</li>
+      <li>A reconnect succeeds, so to the user it looks like a flaky Bluetooth link, not a reboot.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>The voltage the ADC sees is not the dip that resets it</h2>
+    <figure>
+      <div class="scroll">{{TRACE}}</div>
+      <figcaption>Trial 4, one of the 13 resets. Grey line: battery voltage once a second at rest. Amber points: 100&nbsp;ms heartbeat readings once the motors start (each one an ADC reading at that instant). The XRP reset 2.3&nbsp;s into a 60% burst, with the wheels in the air. The RP2040's regulator works down to about 1.8&nbsp;V, yet no reading went below 3.44&nbsp;V. In another reset the lowest reading in the whole run was <strong>4.14&nbsp;V</strong>, 92&nbsp;ms into the burst. The dips that cause resets are spikes far shorter than our 20&nbsp;ms sampling. A voltage reading in software will always look healthier than the battery really is.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Weaker batteries reset at lighter loads</h2>
+    <p>The same four AA cells, drained over about 90 minutes of testing. Rest voltage is the pack with the motors off.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Rest voltage</th><th>Load</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td class="num">4.79 → 4.62 V</td><td>Steady spin, up to 100%, on the floor (trial 1)</td><td><span class="pill ok">no reset in 20 min</span></td></tr>
+          <tr><td class="num">≈ 4.67 V</td><td>Reversing every 150 ms, ramping to 100%, on the floor (trial 2)</td><td>reset after 4.5 min</td></tr>
+          <tr><td class="num">4.56 → 4.31 V</td><td>Reversing every 150 ms, 60%, wheels in the air (trials 3–4)</td><td>reset within 0.1–2.3 s of most bursts</td></tr>
+          <tr><td class="num">4.41 → 4.26 V</td><td>Steady spin, 60%, wheels in the air (trial 5)</td><td>reset after 61 s, then 17 s, then 3.5 s</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Direction reversals are much harsher than steady running. Each reversal pulls an inrush spike, so a program that changes direction abruptly will reset an XRP long before one that drives smoothly.</p>
+  </section>
+
+  <section>
+    <h2>Control runs: fresh batteries, and the RP2350 XRP</h2>
+    <p>Both runs used the harshest load from the study: 4&nbsp;s bursts reversing every 150&nbsp;ms, effort ramping from 60% to 100%, wheels in the air.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Robot</th><th>Batteries (rest voltage)</th><th>Lowest 20&nbsp;ms reading</th><th>Signal (median)</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>XRP-8ae2d, Beta RP2040 (trial 6)</td><td class="num">fresh, 5.75 → 5.39 V</td><td class="num">3.99 V</td><td class="num">−56 dBm</td><td><span class="pill ok">no reset, no drop in 15 min</span></td></tr>
+          <tr><td>XRP-cd040, RP2350 (trial 7)</td><td class="num">as found, 4.98 → 4.79 V</td><td class="num">4.02 V</td><td class="num">−64 dBm</td><td><span class="pill ok">no reset, no drop in 20 min</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>With fresh cells the Beta board took 15 minutes of reversals at 100% that had reset it within seconds at 60% on the drained cells. That confirms the batteries, not the robot or the radio, were the cause.</p>
+    <p class="note">The RP2350 result is not yet a like-for-like comparison. Its cells were in the range (above 4.6&nbsp;V at rest) where the Beta board also survived. To find out whether the RP2350 board resists brownouts better, it needs the same drained cells. Its signal was about 8&nbsp;dB weaker at the same spot, with dips to −106&nbsp;dBm, and it still never dropped. The RP2350 can also report a true brownout (<code>HAD_BOR</code>) separately from power-on, which the RP2040 can't.</p>
+  </section>
+
+  <section>
+    <h2>Signal strength is not a factor</h2>
+    <figure>
+      <div class="scroll">{{RSSI}}</div>
+      <figcaption>RSSI sampled every 250&nbsp;ms by the bridge, with the XRP on blocks at a fixed distance and orientation. Dot: median. Line: 5th percentile and minimum. Motors running made no difference, and neither did battery level: the median stayed between −51 and −56&nbsp;dBm from 4.4&nbsp;V down to 4.0&nbsp;V. In the 16&nbsp;s before every drop, RSSI was normal (−48 to −61&nbsp;dBm). The only readings below −90&nbsp;dBm in the whole study were single isolated samples, taken while the robot was on the floor. None came near a drop.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Every drop</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>#</th><th>Trial</th><th>Load</th><th>Rest V</th><th>When it reset</th><th>Lowest 20&nbsp;ms reading</th><th>RP2040 reset reason</th></tr></thead>
+        <tbody>
+{{EVENTS}}
+        </tbody>
+      </table>
+    </div>
+    <p class="note">* Trial 2's reset reason was overwritten when we sent STOP to recover the robot. Its signature matched the others: the flash log ended with the last line sent over Bluetooth, and the robot came back running its <code>main.py</code> program. From trial 3 on, the test set the "don't auto-run" flag so that the REPL was free after a reset, and read the reset registers directly (<code>CHIP_RESET</code> = <code>0x100</code>, <code>WATCHDOG.REASON</code> = 0).</p>
+  </section>
+
+  <section class="guide">
+    <h2>How to direct users</h2>
+    <div class="case">
+      <h3>The connection drops when the motors start, reverse or stall, and the robot's program stops</h3>
+      <div class="sig">Cause: the batteries can't supply motor current, and the XRP resets</div>
+      <ul>
+        <li>Fit fresh or fully charged batteries. Capacity doesn't matter here: what counts is how hard the voltage sags under a current spike.</li>
+        <li>A battery-voltage reading at rest tells you little. In this study, 4.5&nbsp;V at rest reset on the first reversal at 60% effort.</li>
+        <li>In programs, ramp motor effort up and avoid instant reversals: stop, pause briefly, then reverse.</li>
+        <li>Telltale signs: the drop happens right as the motors start or change direction, and after reconnecting, the program has restarted or stopped.</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h3>XRPWeb can tell the user which case it was</h3>
+      <div class="sig">Suggestion: check the reset reason after every reconnect</div>
+      <ul>
+        <li>After a Bluetooth reconnect, run <code>machine.mem32[0x40064008]</code> on the XRP. If bit 8 (<code>0x100</code>, HAD_POR) is set and <code>time.ticks_ms()</code> is only a few seconds, the XRP rebooted from a power dip. XRPWeb can say so ("Your XRP restarted, most likely low batteries") instead of reporting a lost connection.</li>
+        <li>If the uptime is long, the XRP didn't reboot, and the drop was a real radio or link problem: range, interference, or a PC Bluetooth problem.</li>
+        <li>A STOP reboot is easy to tell apart: it also shows a short uptime, but <code>machine.mem32[0x40058008]</code> (<code>WATCHDOG.REASON</code>) reads <code>0x2</code> (forced reset) instead of 0.</li>
+        <li>On the RP2350 XRP the registers are elsewhere: <code>POWMAN.CHIP_RESET</code> at <code>0x4010002c</code> (bit 16 <code>0x10000</code> = power-on, bit 17 <code>0x20000</code> = brownout) and <code>WATCHDOG.REASON</code> at <code>0x400d8008</code>. Check <code>sys.implementation._machine</code> first: reading the RP2350 address on an RP2040 appeared to lock up XRP-8ae2d (its REPL stopped answering).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other things we found</h2>
+    <ul>
+      <li><strong>XRPWeb over the bridge hung after connecting.</strong> On USB connections XRPWeb sends <code>os.dupterm(None)</code>, which on an XRP reached over Bluetooth cuts the REPL off. The bridge now rewrites it to a no-op.</li>
+      <li><strong>XRP-8ae2d's XRPLib is incomplete.</strong> <code>XRPLib/defaults.py</code> imports a <code>buzzer</code> module that isn't installed, so any program using <code>from XRPLib.defaults import *</code> fails on this robot.</li>
+      <li><strong>No data loss in the Bluetooth REPL.</strong> 138&nbsp;KB of numbered test lines arrived complete, both as short prints and as large ones. An earlier suspicion of 200-byte losses turned out to be a bug in our own test reader.</li>
+      <li><strong>Large programs can run out of memory when started with <code>exec(open(…).read())</code></strong> on the Beta board. Starting them with <code>import</code> compiles straight from the file and avoids it.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How the test was run, and its limits</h2>
+    <ul>
+      <li><strong>Setup:</strong> one XRP Beta (XRP-8ae2d, MicroPython 1.28.0) on one set of low AA cells, 1–2&nbsp;m from an ESP32-S3 BLE bridge acting as the central. Connection interval 30&nbsp;ms, supervision timeout 2&nbsp;s, ATT MTU 247.</li>
+      <li><strong>XRP side:</strong> <code>tools/brownout/bo_test.py</code> sampled the battery every 20&nbsp;ms, wrote a summary line every second (and a heartbeat every 100&nbsp;ms during bursts) to flash, and drove the motors in 4&nbsp;s bursts with 3&nbsp;s rests.</li>
+      <li><strong>Mac side:</strong> <code>tools/brownout/run_brownout_test.py</code> recorded the XRP's output and the bridge diagnostics, classified each drop, read the reset registers, and downloaded the flash log with CRC checks. The raw data is in <code>tools/brownout/results/</code>.</li>
+      <li><strong>Limits:</strong> one set of drained cells; the RP2350 board was only tested on healthy cells; the ESP32 bridge stood in for Chrome's Web Bluetooth, which uses its own connection parameters; voltage was sampled every 20&nbsp;ms, so the real dips were not captured.</li>
+    </ul>
+  </section>
+</main>
